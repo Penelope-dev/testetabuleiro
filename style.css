@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Press+Start+2P&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "PT Serif", serif;
+  text-align: center;
+  background: linear-gradient(135deg, #d9db68 0%, #f39c2a 100%);
+  color: orange;
+}
+
+#titulo {
+  height: 20vh;
+  width: 400px;
+}
+
+#tabuleiro {
+  width: 60vw;
+  height: 360px;
+  background-color: rgb(248, 217, 158);
+  margin: 0 auto;
+  border: 10px solid rgb(255, 159, 49);
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#tabuleiro img {
+  width: 118px;
+  height: 118px;
+  border: 1px solid rgb(255, 159, 49);
+}
